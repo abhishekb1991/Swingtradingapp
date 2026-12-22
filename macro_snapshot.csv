@@ -1,9 +1,9 @@
 as_of,metric,value,macro_score,risk,note,source
-2026-12-21T21:58:40,nifty_trend,0.84,1,LOW,Nifty 20D return 0.8397251480136481; 60D return 9.883916763609847,Yahoo ^NSEI
-2026-12-21T21:58:40,india_vix,13.39,0,LOW,India VIX latest; 20D change -16.883924047036093,Yahoo ^INDIAVIX / NSE VIX proxy
-2026-12-21T21:58:40,usd_inr,92.36,0,LOW,USDINR 20D change -0.33774230077218137,Yahoo INR=X
-2026-12-21T21:58:40,crude_oil,81.87,0,LOW,Crude 20D change -2.5125036032489723,Yahoo CL=F / global proxy
-2026-12-21T21:58:40,fii_5d_cr,0.0,0,LOW,manual FII/FPI 5-day net flow in crore; update from NSDL/exchange data if available,manual macro_inputs.csv
-2026-12-21T21:58:40,rbi_policy_bias,0.0,0,LOW,dovish +1 neutral 0 hawkish -1,manual macro_inputs.csv
-2026-12-21T21:58:40,inflation_bias,0.0,0,LOW,easing inflation +1 neutral 0 high/sticky inflation -1,manual macro_inputs.csv
-2026-12-21T21:58:40,results_season_risk,0.0,0,LOW,normal 0; uncertain peak results season -1,manual macro_inputs.csv
+2026-12-22T20:10:53,nifty_trend,-0.92,1,LOW,Nifty 20D return -0.9226484334825424; 60D return 9.574138545372701,Yahoo ^NSEI
+2026-12-22T20:10:53,india_vix,13.62,0,LOW,India VIX latest; 20D change -21.36258588024581,Yahoo ^INDIAVIX / NSE VIX proxy
+2026-12-22T20:10:53,usd_inr,92.78,0,LOW,USDINR 20D change -0.14550956305993124,Yahoo INR=X
+2026-12-22T20:10:53,crude_oil,84.42,0,LOW,Crude 20D change 5.301234996967086,Yahoo CL=F / global proxy
+2026-12-22T20:10:53,fii_5d_cr,0.0,0,LOW,manual FII/FPI 5-day net flow in crore; update from NSDL/exchange data if available,manual macro_inputs.csv
+2026-12-22T20:10:53,rbi_policy_bias,0.0,0,LOW,dovish +1 neutral 0 hawkish -1,manual macro_inputs.csv
+2026-12-22T20:10:53,inflation_bias,0.0,0,LOW,easing inflation +1 neutral 0 high/sticky inflation -1,manual macro_inputs.csv
+2026-12-22T20:10:53,results_season_risk,0.0,0,LOW,normal 0; uncertain peak results season -1,manual macro_inputs.csv
